@@ -6,10 +6,12 @@
 
 ## Wi-Fi dongle (grey if no devices are detected)
 wi-fi modes: AP, client (radio choice)
+
 ### AP (wpa)
 * ssid:pass
 * IP address/mask
 * DHCP range (if DHCP enabled)
+
 ### Client
 * ssid:pass
 * DHCP or static (radio choice)
@@ -21,6 +23,7 @@ note: only one ICS can be active, checking here should auto-uncheck ICS on the e
 * apn name
 * number (default #99#)
 * username:password
+
 ### incoming SMS
 * send to app
 * send to email:
@@ -31,6 +34,7 @@ note: only one ICS can be active, checking here should auto-uncheck ICS on the e
 ## GSM voice line (grey if no devices are detected)
 * select device (identified by imei)
 * name
+
 ### SIM (imsi)
 *  number (try to find default with ussd)
 *  calls: outgoing, incoming, both
