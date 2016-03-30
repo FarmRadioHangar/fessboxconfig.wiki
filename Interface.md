@@ -21,7 +21,7 @@ wi-fi modes: AP, client (radio choice)
  
 ## 3G data (grey if no devices are detected)
 * select device (identified by IMEI)
-* apn name
+* APN name
 * number (default #99#)
 * username:password
 
@@ -40,5 +40,7 @@ wi-fi modes: AP, client (radio choice)
 *  number (try to find default with ussd)
 *  calls: outgoing, incoming, both
 *  send SMS: any operator, same operator, do not send
+
 > note: SIM configuration should be tied to IMSI, not IMEI.
+
 ## Nexmo/Twillio etc.
