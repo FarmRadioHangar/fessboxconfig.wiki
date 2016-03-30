@@ -10,7 +10,7 @@ wi-fi modes: AP, client (radio choice)
 * ssid:pass
 * IP address/mask
 * DHCP range (if DHCP enabled)
-### Client 
+### Client
 * ssid:pass
 * DHCP or static (radio choice)
 * internet connection sharing (checkbox)
