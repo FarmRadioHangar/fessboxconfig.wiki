@@ -20,7 +20,7 @@ wi-fi modes: AP, client (radio choice)
 > note: only one ICS can be active, checking here should auto-uncheck ICS on the ethernet interface, and vice-versa
  
 ## 3G data (grey if no devices are detected)
-* select device (identified by imei)
+* select device (identified by IMEI)
 * apn name
 * number (default #99#)
 * username:password
@@ -28,17 +28,17 @@ wi-fi modes: AP, client (radio choice)
 ### incoming SMS
 * send to app
 * send to email:
-* ussd? sending sms?
+* USSD? sending SMS?
 
 # Interconnection
 
 ## GSM voice line (grey if no devices are detected)
-* select device (identified by imei)
+* select device (identified by IMEI)
 * name
 
-### SIM (imsi)
+### SIM (identified by IMSI)
 *  number (try to find default with ussd)
 *  calls: outgoing, incoming, both
-*  send sms: any operator, same operator, do not send
-
+*  send SMS: any operator, same operator, do not send
+> note: SIM configuration should be tied to IMSI, not IMEI.
 ## Nexmo/Twillio etc.
