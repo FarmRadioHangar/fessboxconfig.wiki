@@ -16,7 +16,7 @@ wi-fi modes: AP, client (radio choice)
 * ssid:pass
 * DHCP or static (radio choice)
 * internet connection sharing (checkbox)
-note: only one ICS can be active, checking here should auto-uncheck ICS on the ethernet interface, and vice-versa
+ note: only one ICS can be active, checking here should auto-uncheck ICS on the ethernet interface, and vice-versa
  
 ## 3G data (grey if no devices are detected)
 * select device (identified by imei)
