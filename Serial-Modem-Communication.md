@@ -1,6 +1,6 @@
 Full reference: http://download-c.huawei.com/download/downloadCenter?downloadId=14254
 
-To talk to the modem from terminal, you can use `socat - /dev/ttyUSB0,crnl` where /dev/ttyUSB0 is the serial port of the modem.
+To talk to the modem from terminal, you can use `socat - /dev/ttyUSB0,crnl` where `/dev/ttyUSB0` is the serial port of the modem.
 
 ## Relevant commands
 
