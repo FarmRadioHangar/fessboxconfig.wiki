@@ -2,6 +2,7 @@
 
 ## Ethernet
 * DHCP or static (radio choice)
+`[/etc/systemd/network/eth0.network](https://wiki.archlinux.org/index.php/systemd-networkd#Configuration_examples)`
 * internet connection sharing (checkbox)
 
 ## Wi-Fi dongle (grey if no devices are detected)
