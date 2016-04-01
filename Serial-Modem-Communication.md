@@ -17,8 +17,7 @@ AT^CVOICE=? - Check status
 ```
 On a 3G modem used for data, it may be usefull to disable the voice.
 
-* [device mode](http://www.3g-modem-wiki.com/page/Huawei+AT-commands)
-http://www.3g-modem-wiki.com/page/Huawei+AT-commands
+* device mode http://www.3g-modem-wiki.com/page/Huawei+AT-commands
 ```
 AT^U2DIAG=0 – switch the device in modem mode only
 AT^U2DIAG=1 – device in modem mode + CD-ROM
