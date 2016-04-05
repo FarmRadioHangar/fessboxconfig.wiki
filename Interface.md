@@ -23,6 +23,7 @@ wi-fi modes: AP, client (radio choice)
  
 ## 3G data (grey if no devices are detected)
 * select device (identified by IMEI)
+* enable voice (checkbox)
 * APN name
 * number (default #99#)
 * username:password
