@@ -45,7 +45,7 @@ AT+CFUN=1,1 - reboot modem
 * Query system information
 
 `AT^SYSINFO`
-Returns: status, domain, roaming status, mode, SIM state
+- Returns: status, domain, roaming status, mode, SIM state
 
 Status
 0. No service.
@@ -55,10 +55,15 @@ Status
 4. Power-saving and deep sleep state
 
 Domain
+
 0. No service.
+
 1. Only CS service
+
 2. Only PS service
+
 3. PS+CS service
+
 4. CS and PS not registered, searching
 
 Roaming
