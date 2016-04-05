@@ -24,6 +24,15 @@ AT^U2DIAG=1 – device in modem mode + CD-ROM
 AT^U2DIAG=255 – modem mode + CD-ROM + Card Reader
 AT^U2DIAG=256 – modem mode + Card Reader
 ```
+* PIN related
+```
+AT+CPIN? - check PIN settings
+AT+CPIN=<PIN-CODE> - enter PIN-code
+AT+CLCK="SC",0,"<PIN-CODE>" - disable PIN verification
+AT+CLCK="SC",1,"<PIN-CODE>" - add PIN verification
+AT+CLCK="SC",2 - check PIN status (return value "1" if PIN is required by the SIM, "0" if it's not)
+AT+CPWD="SC","<OLD-PIN>","<NEW_PIN>" - change PIN
+```
 * misc
 ``` 
 AT+GMI - get manufacturer
