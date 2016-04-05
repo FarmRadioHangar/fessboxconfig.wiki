@@ -2,7 +2,7 @@ Full reference: http://download-c.huawei.com/download/downloadCenter?downloadId=
 
 To talk to the modem from terminal, you can use `socat - /dev/ttyUSB0,crnl` where `/dev/ttyUSB0` is the serial port of the modem.
 
-### Relevant commands
+## Relevant commands
 
 #### id strings
 ```
@@ -17,7 +17,8 @@ AT^CVOICE=? - Check status
 ```
 On a 3G modem used for data, it may be usefull to disable the voice.
 
-#### device mode http://www.3g-modem-wiki.com/page/Huawei+AT-commands
+#### device mode
+http://www.3g-modem-wiki.com/page/Huawei+AT-commands
 ```
 AT^U2DIAG=0 – switch the device in modem mode only
 AT^U2DIAG=1 – device in modem mode + CD-ROM
@@ -70,8 +71,8 @@ AT+CFUN=1,1 - reboot modem
 * Mode
 ```
 0 - No service.
-1 - AMPS mode (not in use currently)
-2 - CDMA mode (not in use currently)
+1 - AMPS mode
+2 - CDMA mode
 3 - GSM/GPRS mode
 4 - HDR mode
 5 - WCDMA mode
