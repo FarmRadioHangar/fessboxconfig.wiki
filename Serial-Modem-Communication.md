@@ -43,40 +43,41 @@ AT+COPS? - get operator info
 AT+CFUN=1,1 - reboot modem
 ```
 * Query system information
+
 `AT^SYSINFO`
 Returns: status, domain, roaming status, mode, SIM state
 
-### Status
-0 No service.
-1 Restricted service
-2 Valid service
-3 Restricted regional service.
-4 Power-saving and deep sleep state
+Status
+0. No service.
+1. Restricted service
+2. Valid service
+3. Restricted regional service.
+4. Power-saving and deep sleep state
 
-### Domain
-0 No service.
-1 Only CS service
-2 Only PS service
-3 PS+CS service
-4 CS and PS not registered, searching
+Domain
+0. No service.
+1. Only CS service
+2. Only PS service
+3. PS+CS service
+4. CS and PS not registered, searching
 
-### Roaming
-0 Non roaming state
-1 Roaming state
+Roaming
+0. Non roaming state
+1. Roaming state
 
-### Mode
-0 No service.
-1 AMPS mode (not in use currently)
-2 CDMA mode (not in use currently)
-3 GSM/GPRS mode
-4 HDR mode
-5 WCDMA mode
-6 GPS mode
+Mode
+0. No service.
+1. AMPS mode (not in use currently)
+2. CDMA mode (not in use currently)
+3. GSM/GPRS mode
+4. HDR mode
+5. WCDMA mode
+6. GPS mode
 
-### SIM state
-0 Invalid USIM card state or pin code locked
-1 Valid USIM card state
-2 USIM is invalid in case of CS
-3 USIM is invalid in case of PS
-4 USIM is invalid in case of either CS or PS
-255 USIM card is not existent,
+SIM state
+0. Invalid USIM card state or pin code locked
+1. Valid USIM card state
+2. USIM is invalid in case of CS
+3. USIM is invalid in case of PS
+4. USIM is invalid in case of either CS or PS
+255. USIM card is not existent,
