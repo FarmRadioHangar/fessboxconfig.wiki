@@ -1,6 +1,6 @@
 Full reference: http://download-c.huawei.com/download/downloadCenter?downloadId=14254
 
-To talk to the modem from terminal, you can use `socat - /dev/ttyUSB0,crnl` where `/dev/ttyUSB0` is the serial port of the modem.
+To interact with the modem from terminal, you can use `socat - /dev/ttyUSB0,crnl` where `/dev/ttyUSB0` is the serial port of the modem.
 
 ## Relevant commands
 
@@ -34,6 +34,10 @@ AT+CLCK="SC",1,"<PIN-CODE>" - add PIN verification
 AT+CLCK="SC",2 - check PIN status (return value "1" if PIN is required by the SIM, "0" if it's not)
 AT+CPWD="SC","<OLD-PIN>","<NEW_PIN>" - change PIN
 ```
+#### selecting an APN
+```
+AT+CGDCONT=1,”IP”,”<APN-name>”
+```
 #### misc
 ``` 
 AT+GMI - get manufacturer
@@ -43,7 +47,7 @@ AT+CSQ - get signal quality (AT+CSQ=?)
 AT+COPS? - get operator info
 AT+CFUN=1,1 - reboot modem
 ```
-#### Query system information
+#### query system information
 
 `AT^SYSINFO` - Returns: status, domain, roaming status, mode, SIM state
 
