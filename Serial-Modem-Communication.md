@@ -15,7 +15,7 @@ AT^CVOICE=0 - Enable Voice
 AT^CVOICE=1 - Disable Voice
 AT^CVOICE=? - Check status
 ```
-On a 3G modem used for data, it may be usefull to disable the voice.
+> On a 3G modem used for data, it may be usefull to disable the voice.
 
 #### device mode
 http://www.3g-modem-wiki.com/page/Huawei+AT-commands
@@ -25,7 +25,7 @@ AT^U2DIAG=1 – device in modem mode + CD-ROM
 AT^U2DIAG=255 – modem mode + CD-ROM + Card Reader
 AT^U2DIAG=256 – modem mode + Card Reader
 ```
-#### PIN related
+#### PIN operations
 ```
 AT+CPIN? - check PIN settings
 AT+CPIN=<PIN-CODE> - enter PIN-code
@@ -48,9 +48,9 @@ AT+COPS? - get operator info
 AT+CFUN=1,1 - reboot modem
 ```
 #### query system information
-
-`AT^SYSINFO` - Returns: status, domain, roaming status, mode, SIM state
-
+```
+AT^SYSINFO - Returns: status, domain, roaming status, mode, SIM state
+```
 * Status
 ```
 0 - No service.
