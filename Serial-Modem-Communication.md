@@ -25,6 +25,12 @@ AT^U2DIAG=1 – device in modem mode + CD-ROM
 AT^U2DIAG=255 – modem mode + CD-ROM + Card Reader
 AT^U2DIAG=256 – modem mode + Card Reader
 ```
+#### network mode
+http://www.deepthought.ws/mobile/huawei-mobile/huawei-set-modem-mode-3ggprs/
+```
+AT^SYSCFG=13,1,3FFFFFFF,2,4 – connect only to 2G
+AT^SYSCFG=2,0,3FFFFFFF,2,4 – connect to any
+```
 #### PIN operations
 ```
 AT+CPIN? - check PIN settings
