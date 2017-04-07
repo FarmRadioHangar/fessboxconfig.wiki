@@ -29,6 +29,9 @@ AT^U2DIAG=256 – modem mode + Card Reader
 http://www.deepthought.ws/mobile/huawei-mobile/huawei-set-modem-mode-3ggprs/
 ```
 AT^SYSCFG=13,1,3FFFFFFF,2,4 – connect only to 2G
+AT^SYSCFG=14,2,3FFFFFFF,2,4 – 3G only
+AT^SYSCFG=2,1,3FFFFFFF,2,4 – 2G preferred
+AT^SYSCFG=2,2,3FFFFFFF,2,4 – 3G preferred
 AT^SYSCFG=2,0,3FFFFFFF,2,4 – connect to any
 ```
 #### PIN operations
